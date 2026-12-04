@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brain Tumor Detection</title>
+  <link rel="stylesheet" href="demo.css">
+</head>
+<body>
+  <header>
+    <h1>Brain Tumor Detection</h1>
+    <p>Upload a brain MRI image to get an AI prediction.</p>
+  </header>
+
+  <main>
+    <div class="disclaimer">
+      ⚠️ Educational demo only. This is not a medical diagnosis. Always consult a doctor.
+    </div>
+
+    <section class="card">
+      <label for="file-input" class="dropzone" id="dropzone">
+        <span id="drop-text">Click or drag an MRI image here (JPG or PNG)</span>
+        <img id="preview" alt="Preview" hidden>
+      </label>
+      <input type="file" id="file-input" accept="image/png, image/jpeg" hidden>
+      <button id="predict-btn" disabled>Analyze image</button>
+    </section>
+
+    <section class="card" id="result" hidden>
+      <h2 id="result-title"></h2>
+      <p id="result-conf"></p>
+      <div id="bars"></div>
+    </section>
+  </main>
+
+  <footer>Built with Flask and TensorFlow (EfficientNetB0) · Trained on the Brain Tumor MRI Dataset</footer>
+  <script src="demo.js"></script>
+</body>
+</html>
